@@ -13,7 +13,7 @@
   <Category>Network: WebServers: Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8080]/vnc.html</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/Blackcoin-Dev/unraid-templates/main/blackcoin.xml</TemplateURL>
-  <Icon>https://projectblackcoin.org/brand/blackcoin-mark-256.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Blackcoin-Dev/unraid-templates/main/assets/blackcoin-mark-256.png</Icon>
   <ExtraParams>--restart unless-stopped --stop-timeout 150</ExtraParams>
   <PostArgs/>
   <CPUset/>
